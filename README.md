@@ -14,6 +14,8 @@ The **Help** link at the bottom of the app opens this guide.
 Download and source code: **[github.com/strix-systems/StrixCharts](https://github.com/strix-systems/StrixCharts)**. Free to use, change and share
 (MIT licence, see [Licence](#licence)).
 
+StrixCharts is free. If you want to support my work, you can leave a tip at **[ko-fi.com/strixsystems](https://ko-fi.com/strixsystems)**.
+
 ## What you need
 
 - A Windows 10 or 11 computer with an internet connection and a web browser (Edge, Chrome or Firefox).
